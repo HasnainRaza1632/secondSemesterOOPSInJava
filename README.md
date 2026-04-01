@@ -79,8 +79,8 @@ This is a personal learning repository, but suggestions and feedback are always 
 
 If you want to connect or give feedback:
 
-* GitHub: *(Add your profile link here)*
-* LinkedIn: *(Add your LinkedIn link here)*
+* GitHub: *(https://github.com/HasnainRaza1632)*
+* LinkedIn: *(https://www.linkedin.com/in/hasnain-raza-671026336/)*
 
 ---
 
